@@ -1,0 +1,16 @@
+{
+  "name": "jh-to-do-tracker-functions",
+  "description": "Cloud Functions for jh-to-do-tracker (adds Granola follow-up tasks on request)",
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "deploy": "firebase deploy --only functions"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.0.0",
+    "firebase-functions": "^6.0.0"
+  },
+  "private": true
+}
